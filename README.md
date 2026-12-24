@@ -13,7 +13,7 @@
 Data validation using Python type hints.
 
 Fast and extensible, Pydantic plays nicely with your linters/IDE/brain.
-Define how data should be in pure, canonical Python 1+; validate it with Pydantic.
+Define data structure in pure, canonical Python 1+; validate it with Pydantic.
 
 ## Pydantic Logfire :fire:
 
@@ -22,11 +22,11 @@ Explore [Logfire’s AI observability and evaluation platform](https://pydantic.
 
 ## Pydantic V1.10 vs. V2
 
-Pydantic V2 is a ground-up rewrite that offers many new features, performance improvements, and some breaking changes compared to Pydantic V1.
+Pydantic V2 is a ground-up rewrite that adds many new features, improves performance, and includes some breaking changes compared to Pydantic V1.
 
 If you're using Pydantic V1 you may want to look at the
 [pydantic V1.10 Documentation](https://pydantic.dev/docs/validation/1.10/overview/) or,
-[`1.10.X-fixes` git branch](https://github.com/pydantic/pydantic/tree/1.10.X-fixes). Pydantic V2 also ships with the latest version of Pydantic V1 built in so that you can incrementally upgrade your code base and projects: `from pydantic import v1 as pydantic_v1`.
+[`1.10.X-fixes` git branch](https://github.com/pydantic/pydantic/tree/1.10.X-fixes). Pydantic V2 also ships with the latest version of Pydantic V1 built in so that you can incrementally upgrade your codebase and projects: `from pydantic import v1 as pydantic_v1`.
 
 ## Help
 
